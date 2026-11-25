@@ -66,9 +66,14 @@
   background: url("../assets/schedule.png") no-repeat center / cover;
 }
 
+.project-card__visual--coreup {
+  background: url("../assets/coreup.png") no-repeat center / cover;
+}
+
 .project-card__body {
   display: flex;
   flex-direction: column;
+  gap: 16px;
   min-height: 175px;
   margin-top: 18px;
 }
@@ -85,7 +90,6 @@
 }
 
 .project-card__title {
-  margin: 12px 0 0;
   color: #e7eeff;
   font-size: 18px;
   font-weight: 700;
@@ -94,7 +98,6 @@
 }
 
 .project-card__description {
-  margin: 16px 0 0;
   color: #a8b1c9;
   font-size: 14px;
   line-height: 1.7;
@@ -102,7 +105,6 @@
 }
 
 .project-card__points {
-  margin: 16px 0 0;
   padding: 0;
   list-style: none;
   display: grid;
@@ -140,7 +142,7 @@
   align-items: center;
   gap: 12px;
   width: 100%;
-  margin-top: 20px;
+  margin-top: 4px;
 }
 
 .project-card__button {
