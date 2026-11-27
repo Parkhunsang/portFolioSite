@@ -12,6 +12,8 @@ export const projects = [
     ],
     visualClass: "project-card__visual--coreup",
     siteUrl: "https://parkhunsang.github.io/hospital/",
+    notionUrl: "https://app.notion.com/p/4232c1dc27fd800a8b65d0394fd6a6c1?source=copy_link",
+    figmaUrl: "https://www.figma.com/design/mv0U63A4NZnfZ8PclYruwD/%EC%BD%94%EC%96%B4%EC%97%85-%EC%B2%99%EC%B6%94%ED%86%B5%EC%A6%9D%EC%84%BC%ED%84%B0?node-id=8-515&t=08Rv9YEgNvpdySjz-1",
     codeUrl: "https://github.com/Parkhunsang/hospital.git",
   },
   {
@@ -42,6 +44,7 @@ export const projects = [
     ],
     visualClass: "project-card__visual--app",
     siteUrl: "https://airplane.schedules.workers.dev/",
+    notionUrl: "https://app.notion.com/p/Airplane-Schedule-app-2de3ad01fdb448eab6849ec62b3fae34?source=copy_link",
     codeUrl: "https://github.com/Parkhunsang/airplaneSchedule",
   },
   {
@@ -72,6 +75,7 @@ export const projects = [
     ],
     visualClass: "project-card__visual--design",
     siteUrl: "http://daxi88.dothome.co.kr/bluebottle_rwd",
+    notionUrl: "https://app.notion.com/p/Responsive-Web-b0175e30fa3449ca84ffb271ecc16951?source=copy_link",
     codeUrl: "https://github.com/Parkhunsang/bluebottle_rwd",
   },
 ];

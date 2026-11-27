@@ -29,17 +29,40 @@ function ProjectsSection() {
                 </ul>
 
                 <div className="project-card__buttonWrap">
+
                   <a
                     className="project-card__button project-card__button--primary"
                     href={project.siteUrl}
                     target="_blank"
+                    rel="noreferrer"
                   >
                     사이트로 이동
                   </a>
+                  {project.figmaUrl && (
+                    <a
+                      className="project-card__button project-card__button--ghost"
+                      href={project.figmaUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      디자인 보기
+                    </a>
+                  )}
+                  {project.notionUrl && (
+                    <a
+                      className="project-card__button project-card__button--ghost"
+                      href={project.notionUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      프로젝트 개요
+                    </a>
+                  )}
                   <a
                     className="project-card__button project-card__button--ghost"
                     href={project.codeUrl}
                     target="_blank"
+                    rel="noreferrer"
                   >
                     코드 보기
                   </a>
